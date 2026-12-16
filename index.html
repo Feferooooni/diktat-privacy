@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Diktát — Zásady ochrany soukromí / Privacy Policy</title>
+<title>Diktát – Zásady ochrany soukromí / Privacy Policy</title>
 <style>
   :root { color-scheme: light dark; }
   body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
          max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; color: #1c1c1e; background: #fff; }
+  a { color: #4f6bff; } code { font-family: ui-monospace, monospace; }
   @media (prefers-color-scheme: dark) { body { color: #e6e6ea; background: #111118; } a { color: #8aa0ff; } }
   h1 { font-size: 28px; } h2 { font-size: 21px; margin-top: 36px; }
-  a { color: #4f6bff; } code { font-family: ui-monospace, monospace; }
   .lang-switch { margin-bottom: 24px; font-size: 15px; }
   .meta { color: #8a8a8e; font-size: 15px; }
   hr { border: none; border-top: 1px solid #8884; margin: 56px 0; }
@@ -18,148 +18,333 @@
 </head>
 <body>
 
-<!-- ============================ ČESKY ============================ -->
-<section id="cs">
-<p class="lang-switch"><strong>Česky</strong> · <a href="#en">English</a></p>
+<section id="cs" lang="cs">
+<p class="lang-switch"><strong>Česky</strong> · <a href="#en">English</a> · <a href="#podpora">Podpora</a></p>
 
-<h1>Zásady ochrany soukromí — Diktát</h1>
-<p class="meta">Účinné od: 11. června 2026</p>
+<h1>Zásady ochrany soukromí – Diktát</h1>
+<p class="meta">Platí od 17. prosince 2026</p>
 
-<p>Diktát je iOS aplikace a diktovací klávesnice, která převádí řeč na text.
-Tato stránka popisuje, jak aplikace nakládá s daty. Shrnutí: <strong>aplikace
-nemá žádné servery, žádné účty, žádné analytické nástroje ani sledování.</strong></p>
+<p><strong>Krátce:</strong> Diktát nemá účty, reklamy ani sledování a nám nic neposílá.
+Když diktuješ, pošle tvůj hlas službě Soniox, která z něj udělá text. Posílá ho pod
+tvým vlastním klíčem a až s tvým souhlasem. Historie, naučená slova a to, co píšeš,
+zůstávají v tvém iPhonu.</p>
 
-<h2>1. Kdo zpracovává data</h2>
-<p>Provozovatelem aplikace je František Kubíček (dále „my"). Nemáme žádný
-backend — neukládáme ani neshromažďujeme vaše data na svých serverech, protože
-žádné nemáme. Veškerá nastavení a přepsaný text zůstávají na vašem zařízení.</p>
+<p>Zásady popisují Diktát z App Storu: appku, klávesnici a ovládací prvek Diktovat.</p>
 
-<h2>2. Jaká data aplikace zpracovává</h2>
+<h2>1. Kdo za Diktátem stojí</h2>
+<p>Diktát dělá František Kubíček. Appka nám sama nic neposílá. Máme od tebe jen to, co nám
+pošleš ty, třeba e-mail nebo diagnostiku. Kontakt najdeš v části
+<a href="#podpora">Podpora</a>.</p>
+
+<h2>2. Co odchází a komu</h2>
+<p>Jediný příjemce je služba <a href="https://soniox.com">Soniox</a>, která převádí řeč
+na text. Při diktování jí iPhone posílá přímo a šifrovaně:</p>
 <ul>
-  <li><strong>Zvuk (váš hlas).</strong> Při diktování se zvuk z mikrofonu
-  streamuje ke službě <a href="https://soniox.com">Soniox</a>, která ho převede
-  na text. Zvuk se odesílá <em>pod vaším vlastním Soniox API klíčem</em>. My
-  zvuk nikde neukládáme ani k němu nemáme přístup.</li>
-  <li><strong>Soniox API klíč.</strong> Váš klíč se ukládá výhradně do systémové
-  Klíčenky (Keychain) na vašem zařízení. Nikdy se neposílá nám; používá se jen
-  k autentizaci u Soniox.</li>
-  <li><strong>Přepsaný text.</strong> Zůstává na vašem zařízení (v aplikaci, nebo
-  vložený do pole, kam diktujete). Když text zkopírujete, vloží se do schránky
-  vašeho zařízení. My ho nikde neukládáme.</li>
-  <li><strong>Vlastní slovník a nastavení.</strong> Slova, která přidáte do
-  vlastního slovníku, jazyk, délka session a další volby se ukládají lokálně na
-  zařízení. Slova ze slovníku se posílají Soniox jako součást konfigurace
-  přepisu (kvůli správnému pravopisu jmen a termínů).</li>
+  <li><strong>tvůj hlas</strong>, jen od chvíle, kdy diktování spustíš (mikrofonem
+  v klávesnici nebo v appce, Akčním tlačítkem, z Ovládacího centra, Siri nebo Zkratkami),
+  do chvíle, kdy ho zastavíš;</li>
+  <li><strong>tvoje vlastní slova</strong> z Nastavení › Text › Úklid textu, aby je Soniox
+  napsal správně;</li>
+  <li><strong>jazyk diktování</strong> a u češtiny pokyn zachovat hovorové tvary tak, jak
+  zazněly.</li>
+</ul>
+<p>Všechno jde pod tvým klíčem. Přepis ti proto účtuje Soniox a data patří k tvému účtu
+u něj. My k nim přístup nemáme.</p>
+<p>Když klíč ukládáš, pošle ho Diktát serverům Sonioxu v USA i v EU, aby zjistil, jestli
+funguje a ke kterým z nich patří. Takhle ho ověří i před odesláním nahrávky, která čekala
+kvůli klíči. Jako každá služba na internetu vidí Soniox i IP adresu tvého iPhonu.</p>
+<p>Nic dalšího Diktát neposílá. Co píšeš na klávesnici, historie, schránka klávesnice ani
+naučená slova z iPhonu nikam nejdou. Hotový diktát, který nevloží rovnou klávesnice, dá
+Diktát do schránky iOS. S Handoffem ho pak iOS může nabídnout i na tvých dalších
+zařízeních.</p>
+
+<h2>3. Souhlas</h2>
+<p>Než poprvé odejde tvůj hlas, Diktát ti ukáže, co a komu pošle, a zeptá se. Bez souhlasu
+nenahrává a hlas nikam neposílá, ani z klávesnice.</p>
+<p>Souhlas odvoláš v Nastavení › Než začneš › Hlas do Sonioxu › Zobrazit › Odvolat souhlas.
+Běžící diktát se tím hned zastaví a nic dalšího neodejde. Nahrávky, které čekají na přepis,
+zůstanou v iPhonu a neodejdou. Psát na klávesnici můžeš dál.</p>
+
+<h2>4. Co se zvukem děje u Sonioxu</h2>
+<ul>
+  <li><strong>Živý přepis.</strong> Zvuk jde po kouscích a slova se vracejí, jak mluvíš.
+  Podle zásad Sonioxu se takové požadavky zpracují průběžně a neukládají se.</li>
+  <li><strong>Záložní přepis.</strong> Když při diktování mimo klávesnici spadne živé
+  spojení, pošle Diktát po zastavení zbytek nahrávky Sonioxu jako soubor. Když ani to nejde
+  (bez signálu, s nefunkčním klíčem nebo při chybě Sonioxu), nahrávka počká v iPhonu
+  a odejde, až to půjde. Hned po přepisu smaže Diktát soubor i přepis u Sonioxu a nahrávku
+  v iPhonu. Kdyby se smazání u Sonioxu nepovedlo, najdeš soubor ve svém účtu v
+  <a href="https://console.soniox.com">Soniox Console</a> a smažeš ho tam.</li>
+  <li><strong>Jak Soniox data chrání.</strong> Ve svých podmínkách se zavazuje, že hlas,
+  přepisy ani vlastní slova nepoužije k trénování ani vylepšování svých modelů. Šifruje je
+  při přenosu i při uložení. Soniox tak poskytuje stejnou nebo rovnocennou ochranu jako
+  tyhle zásady.</li>
+  <li><strong>Kde.</strong> Klíč z projektu v USA znamená zpracování v USA, klíč
+  z projektu v EU zpracování v EU. Údaje o účtu, spotřebě a platbách může Soniox
+  zpracovávat i mimo zvolený region.</li>
+</ul>
+<p>U Sonioxu jsi zákazník ty. Tvůj účet řídí jeho
+<a href="https://soniox.com/policies/terms-of-service">podmínky</a> a
+<a href="https://soniox.com/policies/privacy-policy">zásady ochrany soukromí</a>.</p>
+
+<h2>5. Soniox klíč</h2>
+<p>Klíč je v Klíčence iPhonu, jen v tomto zařízení, a přes iCloud se nesynchronizuje.
+Klávesnice si z Klíčenky bere jeho kopii, aby mohla diktovat. Nám klíč nikdy nejde.</p>
+<p>Klíč změníš nebo odebereš v Nastavení › Než začneš › Soniox klíč › Změnit. Tlačítko Odebrat
+klíč ho smaže z iPhonu i z klávesnice, souhlas zůstane. Udělej to před smazáním appky, jinak
+může klíč v Klíčence zůstat. Úplně ho zrušíš v Soniox Console, pak přestane fungovat
+všude.</p>
+
+<h2>6. Co zůstává v iPhonu</h2>
+<ul>
+  <li><strong>Historie diktátů</strong> a nastavení včetně vlastních slov.</li>
+  <li><strong>Naučená slova:</strong> jak často píšeš slova a dvojice slov a nová slova
+  pro psaní tahem. V polích pro hesla, e-maily, adresy a čísla se klávesnice neučí.</li>
+  <li><strong>Schránka klávesnice:</strong> posledních 10–100 zkopírovaných textů (počet
+  zvolíš v Nastavení › Text › Historie schránky) a texty v pilulkách. Schránku iOS
+  klávesnice čte, až když ťukneš na Vložit nebo otevřeš historii schránky, ne sama od
+  sebe.</li>
+  <li><strong>Jen můj hlas</strong> (volitelné): z krátké ukázky tvého hlasu spočítá
+  iPhone profil, tedy řadu čísel, ne nahrávku. Ukázka se neukládá. Profil pak v iPhonu
+  odfiltruje cizí hlasy dřív, než zvuk odejde do Sonioxu.</li>
+  <li><strong>Nahrávky čekající na přepis</strong> (bod 4).</li>
+  <li><strong>Záznamy pro diagnostiku</strong> (bod 7).</li>
+</ul>
+<p>Diktát nic z toho nesynchronizuje. Historie, nastavení, vlastní slova a záznamy pro
+diagnostiku můžou být v záloze iPhonu, pokud ji děláš. Naučená slova, schránka klávesnice,
+profil hlasu a čekající nahrávky se nezálohují. Když diktuješ mimo klávesnici, ukazuje
+živá aktivita konec textu, i na zamčené obrazovce.</p>
+
+<h2>7. Diagnostika</h2>
+<p>Diktát sám nic neposílá. Když máš potíž, můžeš ťuknout na Nastavení › Podpora ›
+Sdílet diagnostiku. Vznikne textový soubor s verzí appky, modelem iPhonu, verzí iOS
+a časovým pásmem, se záznamy o tom, co appka a klávesnice dělaly (časy, stavy, chyby,
+délky diktátů v sekundách a ve znacích, paměť), a s hlášeními iOS o pádech, zaseknutích
+a ukončení. Nejsou v něm texty diktátů, nic z toho, co píšeš, ani klíče.</p>
+<p>Soubor pošleš jen tam, kam sám vybereš. Když ho pošleš nám, použijeme ho jen
+k vyřešení potíže.</p>
+<p>Pokud máš v iPhonu zapnuté Nastavení › Soukromí a zabezpečení › Analýza a vylepšení ›
+Sdílet s vývojáři aplikací, může nám Apple ukázat anonymní hlášení o pádech appky.</p>
+
+<h2>8. Klávesnice a plný přístup</h2>
+<p>Bez plného přístupu klávesnice píše, píše tahem, vkládá emoji a přepíná na jiné
+klávesnice. Plný přístup potřebuje na tři věci:</p>
+<ul>
+  <li>diktování: mikrofon a spojení se Sonioxem;</li>
+  <li>schránku: kopírování, vkládání a poslední zkopírované texty;</li>
+  <li>sdílení s appkou Diktát v iPhonu: souhlas, klíč, vlastní a naučená slova, hotové
+  diktáty pro historii a záznamy pro diagnostiku.</li>
+</ul>
+<p>Mikrofon klávesnice nahrává jen po ťuknutí na mikrofon a přestane dalším ťuknutím,
+nebo když klávesnici zavřeš. Zvuk posílá rovnou Sonioxu a nahrávky neuchovává. Klávesnice
+neotevírá žádnou jinou appku. Ani s plným přístupem nikam neposílá, co píšeš.</p>
+
+<h2>9. Co neděláme</h2>
+<p>Nemáme účty ani reklamy. Nepoužíváme analytické ani sledovací nástroje. Data
+neprodáváme a s nikým je nesdílíme kvůli
+reklamě.</p>
+
+<h2>10. Jak data smazat</h2>
+<ul>
+  <li>Diktát: na hlavní obrazovce ho podrž nebo otevři › Smazat.</li>
+  <li>Čekající nahrávka: hlavní obrazovka › karta „Diktování se nepovedlo“ › Smazat
+  nahrávku.</li>
+  <li>Vlastní slovo: Nastavení › Text › Úklid textu › ťukni na slovo › Smazat.</li>
+  <li>Naučená slova: Nastavení › Text › Psaní tahem › přejeď po slově doleva › Zapomenout,
+  nebo Zapomenout všechna (smaže i počty slov a dvojic). Když je seznam prázdný nebo
+  klávesnice nemá plný přístup, smaže je jen smazání appky.</li>
+  <li>Schránka klávesnice: v historii schránky podrž položku › Smazat, nebo v části Vše
+  ťukni na Smazat vše. Texty v pilulkách to nesmaže: otevři pilulku, podrž položku › Smazat.</li>
+  <li>Profil hlasu: Nastavení › Diktování › Jen můj hlas › Smazat profil.</li>
+  <li>Všechno, co Diktát v iPhonu má: smaž appku. Klíč předtím odeber (bod 5).</li>
+  <li>U Sonioxu: soubory a přepisy smažeš v Soniox Console. O údaje k účtu požádáš
+  Soniox na <a href="mailto:support@soniox.com">support@soniox.com</a>.</li>
+  <li>Co jsi poslal nám (e-mail, diagnostiku): napiš a smažeme to.</li>
 </ul>
 
-<h2>3. Co NEděláme</h2>
-<ul>
-  <li>Nemáme uživatelské účty ani přihlašování.</li>
-  <li>Nepoužíváme žádné analytické, reklamní ani sledovací nástroje (SDK).</li>
-  <li>Neshromažďujeme identifikátory, polohu ani diagnostická data.</li>
-  <li>Vaše data neprodáváme ani nesdílíme s nikým pro reklamu.</li>
-</ul>
+<h2>11. Děti</h2>
+<p>Diktát není určený dětem. Diktování potřebuje vlastní účet u Sonioxu a ten je podle
+jeho podmínek jen pro lidi od 18 let. O nikom, ani o dětech, nic nesbíráme.</p>
 
-<h2>4. Třetí strana: Soniox</h2>
-<p>Přepis řeči zajišťuje služba Soniox (<a href="https://soniox.com">soniox.com</a>)
-pod vaším vlastním účtem a API klíčem. Zpracování vašeho zvuku a textu na straně
-Soniox se řídí podmínkami a zásadami ochrany soukromí Soniox. Doporučujeme se s
-nimi seznámit na webu Soniox.</p>
+<h2>12. Změny</h2>
+<p>Když se zásady změní, nové znění bude tady s datem nahoře. Kdyby se změnilo, komu
+nebo proč hlas posíláme, Diktát se tě v appce znovu zeptá na souhlas.</p>
 
-<h2>5. Mikrofon a „Plný přístup" klávesnice</h2>
-<p>Aplikace žádá o přístup k mikrofonu, aby mohla nahrávat řeč k přepisu.
-Diktovací klávesnice vyžaduje zapnutí volby „Povolit plný přístup" v Nastavení
-iOS — to umožňuje klávesnici komunikovat s aplikací (která drží mikrofon) přes
-lokální spojení v rámci vašeho zařízení. Toto spojení neopouští zařízení.</p>
-
-<h2>6. Uchování a smazání dat</h2>
-<p>Soniox API klíč můžete kdykoli odebrat v Nastavení aplikace. Smazáním
-aplikace se odstraní klíč z Klíčenky i všechna lokální nastavení a slovník.
-Případná data na straně Soniox spravujete ve svém Soniox účtu.</p>
-
-<h2>7. Děti</h2>
-<p>Aplikace není určena dětem mladším 13 let a vědomě o nich neshromažďuje
-žádné údaje.</p>
-
-<h2>8. Změny</h2>
-<p>Tyto zásady můžeme aktualizovat. Aktuální verze je vždy na této stránce s
-datem účinnosti nahoře.</p>
-
-<h2>9. Kontakt</h2>
-<p>Dotazy k ochraně soukromí: <a href="mailto:franta.kubicek@gmail.com">franta.kubicek@gmail.com</a></p>
+<h2 id="podpora">13. Podpora a kontakt</h2>
+<p>Máš potíž, otázku, nebo chceš něco smazat? Napiš na
+<a href="mailto:franta.kubicek@gmail.com">franta.kubicek@gmail.com</a>. Když jde
+o chybu, přilož diagnostiku z Nastavení › Podpora › Sdílet diagnostiku (bod 7).</p>
 </section>
 
 <hr>
 
-<!-- ============================ ENGLISH ============================ -->
-<section id="en">
-<p class="lang-switch"><a href="#cs">Česky</a> · <strong>English</strong></p>
+<section id="en" lang="en-US">
+<p class="lang-switch"><a href="#cs">Česky</a> · <strong>English</strong> · <a href="#support">Support</a></p>
 
-<h1>Privacy Policy — Diktát</h1>
-<p class="meta">Effective: June 11, 2026</p>
+<h1>Privacy Policy – Diktát</h1>
+<p class="meta">Effective December 17, 2026</p>
 
-<p>Diktát is an iOS app and dictation keyboard that converts speech to text.
-This page describes how the app handles data. In short: <strong>the app has no
-servers, no accounts, no analytics, and no tracking.</strong></p>
+<p><strong>In short:</strong> Diktát has no accounts, ads or tracking, and it sends nothing to us.
+When you dictate, it sends your voice to Soniox, a service that turns it into text. It does
+so under your own key and only after you agree. Your history, learned words and what you
+type stay on your iPhone.</p>
 
-<h2>1. Who processes data</h2>
-<p>The app is operated by František Kubíček ("we"). We have no backend — we do
-not store or collect your data on any servers, because we operate none. All
-settings and transcribed text stay on your device.</p>
+<p>This policy covers Diktát from the App Store: the app, the keyboard and the Dictate
+control.</p>
 
-<h2>2. What data the app handles</h2>
+<h2>1. Who is behind Diktát</h2>
+<p>Diktát is made by František Kubíček. The app sends us nothing on its own. We only
+have what you send us yourself, such as an email or a diagnostics file. Contact
+details are under <a href="#support">Support</a>.</p>
+
+<h2>2. What leaves your iPhone and who gets it</h2>
+<p>The only recipient is <a href="https://soniox.com">Soniox</a>, a speech-to-text
+service. While you dictate, your iPhone sends it, directly and encrypted:</p>
 <ul>
-  <li><strong>Audio (your voice).</strong> While dictating, microphone audio is
-  streamed to <a href="https://soniox.com">Soniox</a>, which converts it to text.
-  Audio is sent <em>under your own Soniox API key</em>. We never store the audio
-  and have no access to it.</li>
-  <li><strong>Soniox API key.</strong> Your key is stored only in the system
-  Keychain on your device. It is never sent to us; it is used solely to
-  authenticate with Soniox.</li>
-  <li><strong>Transcribed text.</strong> Stays on your device (in the app, or
-  inserted into the field you dictate into). When you copy it, it goes to your
-  device's clipboard. We do not store it anywhere.</li>
-  <li><strong>Custom dictionary and settings.</strong> Words you add to the
-  custom dictionary, language, session length, and other options are stored
-  locally on the device. Dictionary words are sent to Soniox as part of the
-  transcription configuration (to spell names and terms correctly).</li>
+  <li><strong>your voice</strong>, only from the moment you start dictating (with the
+  microphone in the keyboard or the app, the Action Button, Control Center, Siri or
+  Shortcuts) until you stop;</li>
+  <li><strong>your custom words</strong> from Settings › Text › Text Cleanup, so Soniox
+  spells them right;</li>
+  <li><strong>the dictation language</strong> and, for Czech, an instruction to keep
+  colloquial forms as spoken.</li>
+</ul>
+<p>All of it goes under your key. Soniox bills you for the transcription and the data
+belongs to your Soniox account. We have no access to it.</p>
+<p>When you save your key, Diktát sends it to Soniox's US and EU servers to check that it
+works and which of them it belongs to. It checks the key the same way before sending a
+recording that waited because of the key. Like any online service, Soniox also sees your
+iPhone's IP address.</p>
+<p>Diktát sends nothing else. What you type on the keyboard, your history, the keyboard
+clipboard and learned words stay on your iPhone. A finished dictation that the keyboard
+doesn't type in for you goes on the iOS clipboard. With Handoff, iOS may then offer it on
+your other devices.</p>
+
+<h2>3. Consent</h2>
+<p>Before your voice is first sent, Diktát shows you what goes where and asks. Without your
+consent it records nothing and sends no voice, from the keyboard included.</p>
+<p>You can withdraw consent in Settings › Before You Start › Voice to Soniox › View ›
+Withdraw Consent. A dictation in progress stops at once and nothing more is sent.
+Recordings waiting to be transcribed stay on your iPhone and are not sent. You can keep
+typing on the keyboard.</p>
+
+<h2>4. What happens to the audio at Soniox</h2>
+<ul>
+  <li><strong>Live transcription.</strong> Audio goes in small pieces and words come back as
+  you speak. According to Soniox's privacy policy, these requests are processed on the fly
+  and not stored.</li>
+  <li><strong>Backup transcription.</strong> If the live connection drops while you dictate
+  outside the keyboard, Diktát sends the rest of the recording to Soniox as a file once you
+  stop. If that fails too (no signal, a key that doesn't work or a Soniox error), the
+  recording waits on your iPhone and goes when it can. Straight after the transcription,
+  Diktát deletes the file and the transcript at Soniox and the recording on your iPhone. If
+  deletion at Soniox fails, you will find the file in your account in
+  <a href="https://console.soniox.com">Soniox Console</a> and can delete it there.</li>
+  <li><strong>How Soniox protects it.</strong> In its terms, Soniox commits not to use your
+  voice, transcripts or custom words to train or improve its models. It encrypts them in
+  transit and at rest. Soniox therefore provides the same or equal protection as this
+  policy.</li>
+  <li><strong>Where.</strong> A key from a US project means processing in the US; a key from
+  an EU project means processing in the EU. Soniox may process account, usage and billing
+  data outside the chosen region.</li>
+</ul>
+<p>You are Soniox's customer. Your account is governed by its
+<a href="https://soniox.com/policies/terms-of-service">terms</a> and
+<a href="https://soniox.com/policies/privacy-policy">privacy policy</a>.</p>
+
+<h2>5. Your Soniox key</h2>
+<p>The key is kept in your iPhone's Keychain, on this device only, and is not synced through
+iCloud. The keyboard reads a copy of it from the Keychain so it can dictate. The key is
+never sent to us.</p>
+<p>You can change or remove the key in Settings › Before You Start › Soniox Key › Change.
+The Remove Key button deletes it from your iPhone and the keyboard; your consent stays. Do it before
+you delete the app, or the key may stay in the Keychain. To revoke it for good, use Soniox
+Console; it then stops working everywhere.</p>
+
+<h2>6. What stays on your iPhone</h2>
+<ul>
+  <li><strong>Your dictation history</strong> and settings, including your custom
+  words.</li>
+  <li><strong>Learned words:</strong> how often you write words and word pairs, and new
+  words for Slide to Type. Nothing is learned in fields for passwords, emails, addresses and
+  numbers.</li>
+  <li><strong>The keyboard clipboard:</strong> your last 10–100 copied texts (you choose how
+  many in Settings › Text › Clipboard History) and texts in pills. The keyboard reads the
+  iOS clipboard only when you tap Paste or open Clipboard History, never by itself.</li>
+  <li><strong>Only My Voice</strong> (optional): from a short sample of your voice, your
+  iPhone works out a profile, a set of numbers rather than a recording. The sample is not
+  kept. The profile then filters out other voices on your iPhone before any audio goes to
+  Soniox.</li>
+  <li><strong>Recordings waiting to be transcribed</strong> (section 4).</li>
+  <li><strong>Diagnostics records</strong> (section 7).</li>
+</ul>
+<p>Diktát syncs none of this. Your history, settings, custom words and diagnostics records
+may be in your iPhone backup if you make one. Learned words, the keyboard clipboard, the
+voice profile and waiting recordings are not backed up. When you dictate outside the
+keyboard, a Live Activity shows the end of the text, on the Lock Screen too.</p>
+
+<h2>7. Diagnostics</h2>
+<p>Diktát sends nothing on its own. If something goes wrong, you can tap Settings › Support ›
+Share Diagnostics. This creates a text file with the app version, iPhone model, iOS version
+and time zone, records of what the app and keyboard did (times, states, errors, dictation
+lengths in seconds and characters, memory) and iOS reports of crashes, hangs and
+terminations. It contains no dictated text, nothing you type and no keys.</p>
+<p>You choose where the file goes. If you send it to us, we use it only to sort out your
+problem.</p>
+<p>If you have turned on Settings › Privacy &amp; Security › Analytics &amp; Improvements ›
+Share With App Developers, Apple may show us anonymous crash reports for the app.</p>
+
+<h2>8. The keyboard and Full Access</h2>
+<p>Without Full Access the keyboard types (Slide to Type included), inserts emoji and
+switches to other keyboards. It needs Full Access for three things:</p>
+<ul>
+  <li>dictation: the microphone and the connection to Soniox;</li>
+  <li>the clipboard: copying, pasting and your last copied texts;</li>
+  <li>sharing with the Diktát app on your iPhone: consent, the key, your custom and learned
+  words, finished dictations for your history and diagnostics records.</li>
+</ul>
+<p>The keyboard's microphone records only after you tap it and stops at the next tap or
+when you close the keyboard. It sends the audio straight to Soniox and keeps no
+recordings. The keyboard opens no other app. Even with Full Access, it sends nothing you
+type.</p>
+
+<h2>9. What we don't do</h2>
+<p>We have no accounts and no ads. We use no analytics or tracking tools. We don't sell your data or share it with anyone for advertising.</p>
+
+<h2>10. How to delete your data</h2>
+<ul>
+  <li>A dictation: on the main screen, hold or open it › Delete.</li>
+  <li>A waiting recording: main screen › “Dictation Didn’t Work” card › Delete
+  Recording.</li>
+  <li>A custom word: Settings › Text › Text Cleanup › tap the word › Delete.</li>
+  <li>Learned words: Settings › Text › Slide to Type › swipe a word left › Forget, or
+  Forget All (it also clears the word and pair counts). With an empty list, or without Full
+  Access, only deleting the app removes them.</li>
+  <li>Keyboard clipboard: in Clipboard History, hold an item › Delete, or tap Delete All
+  under All. Texts in pills stay: open the pill, hold the item › Delete.</li>
+  <li>Voice profile: Settings › Dictation › Only My Voice › Delete Profile.</li>
+  <li>Everything Diktát keeps on your iPhone: delete the app. Remove the key first
+  (section 5).</li>
+  <li>At Soniox: delete files and transcripts in Soniox Console. For your account data,
+  contact Soniox at <a href="mailto:support@soniox.com">support@soniox.com</a>.</li>
+  <li>Anything you sent us (an email, a diagnostics file): write to us and we will delete
+  it.</li>
 </ul>
 
-<h2>3. What we do NOT do</h2>
-<ul>
-  <li>No user accounts or sign-in.</li>
-  <li>No analytics, advertising, or tracking SDKs.</li>
-  <li>No collection of identifiers, location, or diagnostics.</li>
-  <li>We do not sell or share your data with anyone for advertising.</li>
-</ul>
+<h2>11. Children</h2>
+<p>Diktát is not meant for children. Dictation needs your own Soniox account, which under
+Soniox's terms is only for people aged 18 or over. We collect nothing about anyone,
+children included.</p>
 
-<h2>4. Third party: Soniox</h2>
-<p>Speech transcription is provided by Soniox (<a href="https://soniox.com">soniox.com</a>)
-under your own account and API key. Soniox's handling of your audio and text is
-governed by Soniox's terms and privacy policy. We recommend reviewing them on
-the Soniox website.</p>
+<h2>12. Changes</h2>
+<p>If this policy changes, the new version will be here with the date at the top. If who
+gets your voice, or why, ever changes, Diktát will ask for your consent again in the
+app.</p>
 
-<h2>5. Microphone and keyboard "Full Access"</h2>
-<p>The app requests microphone access to record speech for transcription. The
-dictation keyboard requires enabling "Allow Full Access" in iOS Settings — this
-lets the keyboard communicate with the app (which holds the microphone) over a
-local connection within your device. This connection never leaves the device.</p>
-
-<h2>6. Data retention and deletion</h2>
-<p>You can remove the Soniox API key anytime in the app's Settings. Deleting the
-app removes the key from the Keychain and all local settings and dictionary. Any
-data on the Soniox side is managed in your Soniox account.</p>
-
-<h2>7. Children</h2>
-<p>The app is not directed to children under 13 and does not knowingly collect
-any data from them.</p>
-
-<h2>8. Changes</h2>
-<p>We may update this policy. The current version is always on this page with the
-effective date shown above.</p>
-
-<h2>9. Contact</h2>
-<p>Privacy questions: <a href="mailto:franta.kubicek@gmail.com">franta.kubicek@gmail.com</a></p>
+<h2 id="support">13. Support and Contact</h2>
+<p>Having trouble, got a question, or want something deleted? Email
+<a href="mailto:franta.kubicek@gmail.com">franta.kubicek@gmail.com</a>. If it's a bug,
+attach a diagnostics file from Settings › Support › Share Diagnostics (section 7).</p>
 </section>
 
 </body>
